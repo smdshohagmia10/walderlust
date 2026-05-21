@@ -20,7 +20,7 @@ const Navbar = () => {
         </li>
       </div>
       <div>
-        <Image src="/assets/Wanderlast.png" alt="Wanderlast" width={150} height={150} />
+        <Image src="/assets/Wanderlast.png" alt="Wanderlast" width={150} height={50} className="w-auto h-auto" />
       </div>
 
       <div className="flex gap-5 list-none">
